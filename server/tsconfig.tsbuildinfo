@@ -1,1 +1,1 @@
-{"root":["./src/app.ts","./src/server.ts","./src/socket/socket.ts"],"version":"5.9.0-dev"}
+{"root":["./src/app.ts","./src/server.ts","./src/routes/notes.ts","./src/routes/users.ts","./src/socket/socket.ts"],"version":"6.0.0-dev"}
